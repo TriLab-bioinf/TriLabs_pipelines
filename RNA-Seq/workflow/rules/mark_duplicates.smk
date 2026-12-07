@@ -21,7 +21,7 @@ rule mark_duplicates:
         "benchmarks/3-noduplicates/{sample}.tsv"
     shell:
         """
-        module load GATK/4.6.0.0 picard/3.3.0 
+        module load GATK/4.6.0.0 picard/3.4.0 
 
         gatk --java-options "-Xmx64G -Djava.io.tmpdir={output.tmpdir} -DGATK_STACKTRACE_ON_USER_EXCEPTION=true" MarkDuplicates \
                 {params} \
